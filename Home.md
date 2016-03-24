@@ -1,6 +1,6 @@
 Welcome to the FantasyDuel wiki!
 
-![FantasyDuel](https://wlmiii.net/blog/wp-content/uploads/2016/03/Fantasy-Duel.png)
+[[https://wlmiii.net/blog/wp-content/uploads/2016/03/Fantasy-Duel.png|alt=FantasyDuel]]
 
 This is an app I created while going through Mark Price's excellent course on Udemy.com titled "iOS 9 and Swift 2: From Beginner to Paid Professional". The exercise was to create a simple application using the skills learned from the course.
 
